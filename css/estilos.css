@@ -1,0 +1,54 @@
+html{
+    height: 100%;
+}
+
+body{
+    min-height: 100%;
+    font-family: "Courier New", Courier, monospace;
+    background: url("../image/parsely.jpg") no-repeat center center fixed;
+    background-size: cover;
+    margin: 0;
+    padding: 30px;
+}
+
+h1{
+    color: #fc9637;
+    text-shadow: 2px 2px 5px black;
+}
+
+h3{
+    font-family: 'Open Sans', Arial, sans-serif;
+    font-size: 2em;
+    font-style: italic;
+    font-weight: 800;
+    color: #444885;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 5px white;
+}
+
+p{
+    font-size: 28px;
+    font-weight: bold;
+    color: black;
+}
+
+.message{
+    font-size: 22px;
+    color: black;
+    margin: 10px 0;
+}
+
+.true{
+    color: lime;
+    font-weight: bold;
+}
+
+.false{
+    color: red;
+    font-weight: bold;
+}
+
+hr{
+    width: 50%;
+    margin-left: 0;
+}
